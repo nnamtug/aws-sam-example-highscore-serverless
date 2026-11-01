@@ -7,18 +7,19 @@ updates:
       interval: "weekly"
 
   # Lambda function dependencies (pip / requirements.txt)
-  - package-ecosystem: "pip"
-    directory: "/lambda/hello_world"
-    schedule:
-      interval: "weekly"
+  # commented out since the lambda functions do not have any dependencies at this time
+  # - package-ecosystem: "pip"
+  #   directory: "/lambda/hello_world"
+  #   schedule:
+  #     interval: "weekly"
 
-  - package-ecosystem: "pip"
-    directory: "/lambda/score"
-    schedule:
-      interval: "weekly"
+  # - package-ecosystem: "pip"
+  #   directory: "/lambda/score"
+  #   schedule:
+  #     interval: "weekly"
 
-  - package-ecosystem: "pip"
-    directory: "/lambda/top_scores"
-    schedule:
-      interval: "weekly"
+  # - package-ecosystem: "pip"
+  #   directory: "/lambda/top_scores"
+  #   schedule:
+  #     interval: "weekly"
 
